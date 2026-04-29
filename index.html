@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Higor Spinosa - Analista de Dados</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+        }
+        .green-accent { color: #22c55e; }
+        .bg-green-accent { background-color: #22c55e; }
+        
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: #22c55e;
+            transform: translateY(-5px);
+        }
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border: 4px solid #22c55e;
+        }
+        .btn-primary {
+            background-color: #22c55e;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #16a34a;
+            transform: scale(1.05);
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-white/10 py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter">DATA<span class="green-accent">FOLIO</span></span>
+            <div class="space-x-8 hidden md:block text-sm font-medium">
+                <a href="#home" class="hover:text-green-500 transition">Início</a>
+                <a href="#sobre" class="hover:text-green-500 transition">Sobre</a>
+                <a href="#habilidades" class="hover:text-green-500 transition">Habilidades</a>
+                <a href="#projetos" class="hover:text-green-500 transition">Projetos</a>
+                <a href="#contato" class="hover:text-green-500 transition">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="min-h-screen flex items-center pt-20">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-4">Higor <span class="green-accent">Spinosa</span></h1>
+                <h2 class="text-2xl md:text-3xl font-light mb-6 text-slate-300">Especialista em Power BI</h2>
+                <p class="text-slate-400 text-lg mb-8 max-w-lg">
+                    Transformando dados brutos em insights estratégicos e decisões baseadas em evidências através de visualizações modernas e precisas.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#sobre" class="btn-primary text-slate-900 px-8 py-3 rounded-full font-bold">Sobre mim</a>
+                </div>
+            </div>
+            <div class="flex justify-center md:justify-end">
+                <!-- SUBSTITUIR: src pelo caminho da sua foto final -->
+                <img src="./foto.jpg" alt="Higor Spinosa" class="profile-img rounded-full shadow-2xl shadow-green-500/20">
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE SECTION -->
+    <section id="sobre" class="py-24 bg-slate-800/30">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl">
+                <h3 class="text-3xl font-bold mb-8 flex items-center gap-4">
+                    <span class="w-12 h-1 bg-green-accent"></span> Sobre mim
+                </h3>
+                <p class="text-slate-300 text-lg leading-relaxed mb-8">
+                    Analista de dados focado em criar soluções de Business Intelligence que agregam valor real ao negócio. Tenho experiência em modelagem de dados, automação de relatórios e design de dashboards focados na experiência do usuário (UX).
+                </p>
+                <div class="inline-block p-6 glass-card rounded-2xl">
+                    <span class="text-5xl font-bold green-accent">2+</span>
+                    <p class="text-sm uppercase tracking-widest mt-2">Anos de Experiência</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HABILIDADES SECTION -->
+    <section id="habilidades" class="py-24">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-12 text-center">Habilidades Técnicas</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h4 class="text-xl font-bold mb-2">Power BI</h4>
+                    <p class="text-slate-400 text-sm">Modelagem DAX, Power Query e desenvolvimento de visuais avançados.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">📗</div>
+                    <h4 class="text-xl font-bold mb-2">Excel</h4>
+                    <p class="text-slate-400 text-sm">Tabelas dinâmicas, fórmulas avançadas e automação de planilhas.</p>
+                </div>
+                <div class="glass-card p-8 rounded-2xl text-center">
+                    <div class="text-4xl mb-4">💡</div>
+                    <h4 class="text-xl font-bold mb-2">Análise de Dados</h4>
+                    <p class="text-slate-400 text-sm">Transformação de dados em narrativas acionáveis para o negócio.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETOS SECTION -->
+    <section id="projetos" class="py-24 bg-slate-800/30">
+        <div class="container mx-auto px-6">
+            <h3 class="text-3xl font-bold mb-12 flex items-center gap-4">
+                <span class="w-12 h-1 bg-green-accent"></span> Projetos
+            </h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Projeto 1 -->
+                <div class="glass-card overflow-hidden rounded-2xl">
+                    <img src="./Logistica.png" alt="Logistica" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Painel de Entregas</h4>
+                        <p class="text-slate-400 text-sm mb-6">Monitoramento de volumes e produtividade logística por região e categoria.</p>
+                        <!-- SUBSTITUIR: href pelo link do seu dashboard -->
+                        <a href="#" target="_blank" class="inline-block green-accent font-bold hover:underline">Ver detalhes →</a>
+                    </div>
+                </div>
+                <!-- Projeto 2 -->
+                <div class="glass-card overflow-hidden rounded-2xl">
+                    <img src="./vendas.png" alt="Vendas" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Análise de Vendas Comercial</h4>
+                        <p class="text-slate-400 text-sm mb-6">Dashboard de faturamento total, ticket médio e performance de filiais.</p>
+                        <!-- SUBSTITUIR: href pelo link do seu dashboard -->
+                        <a href="#" target="_blank" class="inline-block green-accent font-bold hover:underline">Ver detalhes →</a>
+                    </div>
+                </div>
+                <!-- Projeto 3 -->
+                <div class="glass-card overflow-hidden rounded-2xl">
+                    <img src="./covid.png" alt="Covid" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold mb-2">Monitoramento Global COVID</h4>
+                        <p class="text-slate-400 text-sm mb-6">Visualização de dados mundiais de vacinação e novos casos em tempo real.</p>
+                        <!-- SUBSTITUIR: href pelo link do seu dashboard -->
+                        <a href="#" target="_blank" class="inline-block green-accent font-bold hover:underline">Ver detalhes →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO SECTION -->
+    <section id="contato" class="py-24">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold mb-4">Contato</h3>
+            <p class="text-slate-400 mb-12">Entre em contato para parcerias ou novos projetos.</p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8">
+                <a href="https://www.linkedin.com/in/higor-spinosa-260191273" target="_blank" class="flex items-center gap-3 hover:text-green-500 transition">
+                    <span class="p-3 bg-slate-800 rounded-lg">LinkedIn</span>
+                    <span>higor-spinosa-260191273</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-white/5 text-center text-slate-500 text-xs">
+        <p>&copy; 2026 Higor Spinosa. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
